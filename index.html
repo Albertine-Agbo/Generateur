@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Générateur de mots de passe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Générateur de mots de passe</h1>
+    
+    <div class="options">
+      <label>
+        Longueur :
+        <input type="number" id="longueur" value="8" min="4" max="32">
+      </label>
+
+      <label>
+        <input type="checkbox" id="lettres" checked>
+        Lettres
+      </label>
+
+      <label>
+        <input type="checkbox" id="chiffres" checked>
+        Chiffres
+      </label>
+
+      <label>
+        <input type="checkbox" id="symboles">
+        Symboles
+      </label>
+    </div>
+     <!-- Onclick permet d'appeler la fonction depuis le js pour l'attribuer au bouton ici -->
+    <button onclick="generer()">Générer</button>
+    <p id="mdp"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
